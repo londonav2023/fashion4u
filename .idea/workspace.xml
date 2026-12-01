@@ -1,0 +1,1742 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="72f44bc5-d169-4823-817d-b9098056eecf" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_TABLE_DETAILS" value="true" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
+      <file leaf-file-name="OptionsController.php" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/DB/Controllers/OptionsController.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="759">
+              <caret line="39" column="11" lean-forward="false" selection-start-line="39" selection-start-column="11" selection-end-line="39" selection-end-column="11" />
+              <folding>
+                <marker date="1521087444883" expanded="true" signature="1149:1169" ph="SELECT vat F... misc" />
+                <marker date="1521087444883" expanded="true" signature="1522:1627" ph="SELECT endOf... misc" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="main.php" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/main.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1748">
+              <caret line="76" column="33" lean-forward="false" selection-start-line="76" selection-start-column="33" selection-end-line="76" selection-end-column="33" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="shop.php" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/shop.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="3358">
+              <caret line="148" column="49" lean-forward="false" selection-start-line="148" selection-start-column="49" selection-end-line="148" selection-end-column="49" />
+              <folding>
+                <marker date="1520090377199" expanded="true" signature="6301:6630" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="6396:6630" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="6429:6630" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="6534:6630" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="6843:6931" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="7164:7254" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="7439:8124" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="8313:8395" ph="..." />
+                <marker date="1520090377199" expanded="false" signature="8357:8372" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="8373:8395" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9139:9276" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9166:9276" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9191:9276" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9470:9726" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9494:9726" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9530:9643" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="9690:9713" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10005:10570" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10092:10555" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10192:10247" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10346:10401" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10486:10540" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10793:11074" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10880:11059" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="10990:11044" ph="..." />
+                <marker date="1520090377199" expanded="true" signature="11146:11160" ph="..." />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="reports.php" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/reports.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="690">
+              <caret line="178" column="40" lean-forward="false" selection-start-line="178" selection-start-column="40" selection-end-line="178" selection-end-column="40" />
+              <folding>
+                <element signature="e#6#36#0#PHP" expanded="false" />
+                <element signature="e#264#288#0#PHP" expanded="false" />
+                <element signature="e#437#470#0#PHP" expanded="false" />
+                <element signature="e#604#624#0#PHP" expanded="false" />
+                <element signature="e#834#881#0#PHP" expanded="false" />
+                <element signature="e#1228#1247#0#PHP" expanded="false" />
+                <element signature="e#1439#4133#0#PHP" expanded="false" />
+                <element signature="e#1482#2532#0#PHP" expanded="false" />
+                <element signature="e#2542#2912#0#PHP" expanded="false" />
+                <element signature="e#2922#4091#0#PHP" expanded="false" />
+                <element signature="e#4552#4585#0#PHP" expanded="false" />
+                <element signature="e#6507#6524#0#PHP" expanded="false" />
+                <element signature="e#6604#6630#0#PHP" expanded="false" />
+                <element signature="e#7515#7540#0#PHP" expanded="false" />
+                <element signature="e#8727#8754#0#PHP" expanded="false" />
+                <element signature="e#9723#9746#0#PHP" expanded="false" />
+                <element signature="e#13414#13433#0#PHP" expanded="false" />
+                <element signature="e#13808#16507#0#PHP" expanded="false" />
+                <element signature="e#14396#16507#0#PHP" expanded="false" />
+                <element signature="e#16662#16695#0#PHP" expanded="false" />
+                <element signature="e#16712#22047#0#PHP" expanded="false" />
+                <element signature="e#21034#21069#0#PHP" expanded="false" />
+                <element signature="e#22186#22219#0#PHP" expanded="false" />
+                <element signature="e#24482#24506#0#PHP" expanded="false" />
+                <element signature="e#31382#31412#0#PHP" expanded="false" />
+                <element signature="n#PrintMostSoldProductInfo#0;n#!!top" expanded="false" />
+                <element signature="e#33497#33530#0#PHP" expanded="false" />
+                <element signature="n#PrintOutOfStockProductsInfo#0;n#!!top" expanded="false" />
+                <element signature="e#35057#35076#0#PHP" expanded="false" />
+                <element signature="n#PrintProductInfo#0;n#!!top" expanded="false" />
+                <element signature="e#36149#36180#0#PHP" expanded="false" />
+                <element signature="n#PrintProductCombinationsTable#0;n#!!top" expanded="false" />
+                <element signature="e#37410#37460#0#PHP" expanded="false" />
+                <element signature="n#PrintCustomerInformation_OrdersByCustomer#0;n#!!top" expanded="false" />
+                <element signature="e#38955#38990#0#PHP" expanded="false" />
+                <element signature="n#PrintShortOrdersTable#0;n#!!top" expanded="false" />
+                <element signature="e#40506#40557#0#PHP" expanded="false" />
+                <element signature="n#PrintCustomerInformation_OrdersByStatus#0;n#!!top" expanded="false" />
+                <element signature="e#43637#43676#0#PHP" expanded="false" />
+                <element signature="n#PrintOrderIntroduction_OrdersByCustomer#0;n#!!top" expanded="false" />
+                <element signature="e#45682#45730#0#PHP" expanded="false" />
+                <element signature="n#PrintTopFormInReport#0;n#!!top" expanded="false" />
+                <marker date="1521047119300" expanded="true" signature="505:528" ph="SELECT * FRO... customers" />
+                <marker date="1521047119300" expanded="true" signature="890:959" ph="SELECT CONCA... customers" />
+                <marker date="1521047119300" expanded="true" signature="4970:5065" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="5866:5888" ph="SELECT * FRO... products" />
+                <marker date="1521047119300" expanded="true" signature="6188:6409" ph="SELECT order... orders" />
+                <marker date="1521047119300" expanded="true" signature="7060:7100" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="14160:14212" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="14530:14578" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="24697:25324" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="24724:25324" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="24889:25324" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="24943:25324" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="24982:25305" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="25077:25282" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="25379:26663" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="25418:26062" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="25485:26039" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="26101:26627" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="26180:26558" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="26717:27563" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="26757:27544" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="26834:27521" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="27622:28578" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="27661:28072" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="27735:28049" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28111:28559" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28189:28536" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28632:30011" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28675:29313" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28741:29285" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28879:29254" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="28943:29086" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29006:29047" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29356:29988" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29420:29960" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29558:29929" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29622:29765" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="29685:29726" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30065:30263" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30104:30263" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30179:30263" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30465:31009" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30504:30990" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30577:30967" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="30662:30940" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="31078:31309" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="31137:31290" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="32373:32705" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="32415:32705" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="32447:32668" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="32478:32635" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="33912:34286" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="33958:34286" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="33994:34245" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="34029:34208" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="36480:36733" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="36508:36705" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="36535:36676" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="39128:39489" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="39170:39489" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="39198:39460" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="39225:39431" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="42320:42854" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="42440:42854" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="42476:42817" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="42511:42780" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="45786:45799" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="45800:46195" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="45879:45908" ph="..." />
+                <marker date="1521047119300" expanded="true" signature="45909:46189" ph="..." />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="ProductController.php" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/DB/Controllers/ProductController.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="23">
+              <caret line="88" column="42" lean-forward="false" selection-start-line="88" selection-start-column="42" selection-end-line="88" selection-end-column="42" />
+              <folding>
+                <marker date="1518610898366" expanded="true" signature="3275:3315" ph="SELECT COUNT... products" />
+                <marker date="1518610898366" expanded="true" signature="5628:5673" ph="SELECT * FRO... products" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="ordersAdmin.php" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/ordersAdmin.php">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="506">
+              <caret line="44" column="61" lean-forward="false" selection-start-line="44" selection-start-column="57" selection-end-line="44" selection-end-column="61" />
+              <folding>
+                <element signature="e#98#128#0#PHP" expanded="false" />
+                <element signature="e#452#476#0#PHP" expanded="false" />
+                <element signature="e#2495#2523#0#PHP" expanded="false" />
+                <element signature="e#2884#4336#0#PHP" expanded="false" />
+                <element signature="e#3250#4336#0#PHP" expanded="false" />
+                <marker date="1518892418216" expanded="true" signature="868:965" ph="SELECT * FRO... orders" />
+                <marker date="1518892418216" expanded="true" signature="1230:1295" ph="SELECT * FRO... products" />
+                <marker date="1518892418216" expanded="true" signature="2130:2265" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="2290:2399" ph="UPDATE order... " />
+                <marker date="1518892418216" expanded="true" signature="2727:2866" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="2935:3155" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="2935:3164" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="2935:3239" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="2935:3240" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="2935:3241" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="3350:3625" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="3660:3948" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="4057:4332" ph="SELECT order... orders" />
+                <marker date="1518892418216" expanded="true" signature="4654:4723" ph="SELECT CONCA... customers" />
+                <marker date="1518892418216" expanded="true" signature="5089:6742" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5126:6731" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5161:5851" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5266:5832" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5411:5596" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5639:5808" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5886:6716" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="5991:6697" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6136:6461" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6249:6434" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6504:6673" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6784:6785" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6784:7192" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6821:7192" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6913:7192" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6925:7179" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="6936:7166" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="7192:7231" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="7721:7895" ph="..." />
+                <marker date="1518892418216" expanded="true" signature="7721:7996" ph="..." />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>$_SESSOP$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSO$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESS$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSIO$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION[] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION['] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION['';] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION[''] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION['va'] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION['vat'] = $_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>$_SESSION['vat_field'] . $_SESSION['vat_alias'];</find>
+      <find>PrintReportsForm</find>
+      <find>שם המוצר</find>
+      <find>PrintDetailedOrders</find>
+      <find>unitprice</find>
+      <find>reportsForm</find>
+      <find>טווח מחירים</find>
+      <find>$checked</find>
+      <find>priceRange</find>
+      <find>as unit</find>
+      <find>on</find>
+      <find>vat</find>
+      <find>update</find>
+      <find>UpdateVAT</find>
+      <find>filterFlag</find>
+      <find>vat_range</find>
+      <find>getp</find>
+    </findStrings>
+    <replaceStrings>
+      <replace>בצד</replace>
+      <replace>המצורף לדף</replace>
+      <replace>המצורף לדף זה</replace>
+      <replace>head</replace>
+      <replace>first</replace>
+      <replace>header</replace>
+      <replace>$_SESSION['sumOfStatus']</replace>
+      <replace>$ordersArray</replace>
+      <replace>$_SESSION['numberOfProducts']</replace>
+      <replace>echo</replace>
+    </replaceStrings>
+    <dirStrings>
+      <dir>C:\xampp\htdocs\fashion4u-NEW</dir>
+    </dirStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/searchProduct.php" />
+        <option value="$PROJECT_DIR$/contact.html" />
+        <option value="$PROJECT_DIR$/changePassword.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/CustomerFullNameEntity.php" />
+        <option value="$PROJECT_DIR$/backup/updateProductForm.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/ProductEntity.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/ProductCountEntity.php" />
+        <option value="$PROJECT_DIR$/contact.php" />
+        <option value="$PROJECT_DIR$/DB/Models/CustomerModel.php" />
+        <option value="$PROJECT_DIR$/js/dateSelector.js" />
+        <option value="$PROJECT_DIR$/test.php" />
+        <option value="$PROJECT_DIR$/../fashion4u/index.php" />
+        <option value="$PROJECT_DIR$/css/style.css" />
+        <option value="$PROJECT_DIR$/updateAmount.php" />
+        <option value="$PROJECT_DIR$/addProductForm.php" />
+        <option value="$PROJECT_DIR$/updateProductForm.php" />
+        <option value="$PROJECT_DIR$/addProduct.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/CartViewController.php" />
+        <option value="$PROJECT_DIR$/fileClass.php" />
+        <option value="$PROJECT_DIR$/FileClass.php" />
+        <option value="$PROJECT_DIR$/FileExport.php" />
+        <option value="$PROJECT_DIR$/fileExport.php" />
+        <option value="$PROJECT_DIR$/ajax.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/ProductController.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/OrderController.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/OrderEntity.php" />
+        <option value="$PROJECT_DIR$/DB/Models/OrderModel.php" />
+        <option value="$PROJECT_DIR$/orders.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/CustomerController.php" />
+        <option value="$PROJECT_DIR$/functions.php" />
+        <option value="$PROJECT_DIR$/header.php" />
+        <option value="$PROJECT_DIR$/DB/Models/ProductModel.php" />
+        <option value="$PROJECT_DIR$/ordersAdmin.php" />
+        <option value="chrome-extension://mciiogijehkdemklbdcbfkefimifhecn/libs/jquery-2.1.0.min.js" />
+        <option value="$PROJECT_DIR$/showCart.php" />
+        <option value="$PROJECT_DIR$/placeOrder.php" />
+        <option value="$PROJECT_DIR$/showOrder.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/Discounts.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/VatEntity.php" />
+        <option value="$PROJECT_DIR$/DB/Entities/DiscountsEntity.php" />
+        <option value="$PROJECT_DIR$/shop.php" />
+        <option value="$PROJECT_DIR$/reports.php" />
+        <option value="$PROJECT_DIR$/DB/Models/MiscModel.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/MiscController.php" />
+        <option value="$PROJECT_DIR$/vatDiscounts.php" />
+        <option value="$PROJECT_DIR$/DB/Controllers/OptionsController.php" />
+        <option value="$PROJECT_DIR$/index.php" />
+        <option value="$PROJECT_DIR$/showProduct.php" />
+        <option value="chrome-extension://gighmmpiobklfepjocnamgkkbiglidom/include.preload.js" />
+        <option value="$PROJECT_DIR$/js/fash4u.js" />
+        <option value="$PROJECT_DIR$/main.php" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="PhpServers">
+    <servers>
+      <server host="localhost" id="8260e230-e974-4c28-b46e-f6ecbf41562a" name="Apache on XAMPP" />
+    </servers>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" backward_compatibility_performed="true" interpreter_name="PHP on XAMPP" />
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-8" />
+    <option name="y" value="-8" />
+    <option name="width" value="1382" />
+    <option name="height" value="754" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="Scope" currentSubView="Project Files" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scratches" />
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="DB" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="Models" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="DB" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="Entities" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="fashion4u-NEW" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="DB" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="Controllers" />
+              <option name="myItemType" value="com.jetbrains.php.projectView.PhpTreeStructureProvider$1" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+      <pane id="Scope">
+        <subPane subId="Project Files">
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="fashion4u-NEW">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="fashion4u-NEW">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="js">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="fashion4u-NEW">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="DB">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="Models">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="fashion4u-NEW">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="DB">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="Entities">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT USER_OBJECT="Root">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="fashion4u-NEW">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="DB">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT USER_OBJECT="Controllers">
+              <option name="myItemId" value="" />
+              <option name="myItemType" value="" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../fashion4U" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="settings.editor.selected.configurable" value="reference.settingsdialog.IDE.editor.colors.Font" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\xampp\htdocs\fashion4u-NEW" />
+      <recent name="C:\xampp\htdocs\fashion4u-NEW\DB\Entities" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\xampp\htdocs\fashion4u-NEW" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="PHP Web Application.DebugWithApplicationSettings">
+    <configuration default="true" type="CodeceptionConfigurationType" factoryName="Codeception">
+      <PhpTestRunnerSettings />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerJest" factoryName="Jest">
+      <node-interpreter value="project" />
+      <working-dir value="" />
+      <envs />
+      <scope-kind value="ALL" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerProtractor" factoryName="Protractor">
+      <config-file value="" />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="NodeJSConfigurationType" factoryName="Node.js" path-to-node="project" working-dir="">
+      <method />
+    </configuration>
+    <configuration default="true" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner />
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpBehatConfigurationType" factoryName="Behat">
+      <BehatRunner />
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpLocalRunConfigurationType" factoryName="PHP Console">
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpSpecConfigurationType" factoryName="PHPSpec">
+      <PhpTestRunnerSettings />
+      <method />
+    </configuration>
+    <configuration default="true" type="PhpWebAppRunConfigurationType" factoryName="PHP Web Application" start_url="">
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.npm" factoryName="npm">
+      <command value="run" />
+      <scripts />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="mocha-javascript-test-runner" factoryName="Mocha">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <working-directory />
+      <pass-parent-env>true</pass-parent-env>
+      <envs />
+      <ui />
+      <extra-mocha-options />
+      <test-kind>DIRECTORY</test-kind>
+      <test-directory />
+      <recursive>false</recursive>
+      <method />
+    </configuration>
+    <configuration default="false" name="DebugWithApplicationSettings" type="PhpWebAppRunConfigurationType" factoryName="PHP Web Application" server_name="Apache on XAMPP" start_url="/fashion4u-NEW">
+      <method />
+    </configuration>
+    <configuration default="false" name="Debug index.php (JS and PHP)" type="JavascriptDebugType" factoryName="JavaScript Debug" uri="http://localhost/fashion4u-NEW/index.php?XDEBUG_SESSION_START=phpstorm">
+      <method />
+    </configuration>
+    <list size="2">
+      <item index="0" class="java.lang.String" itemvalue="PHP Web Application.DebugWithApplicationSettings" />
+      <item index="1" class="java.lang.String" itemvalue="JavaScript Debug.Debug index.php (JS and PHP)" />
+    </list>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="72f44bc5-d169-4823-817d-b9098056eecf" name="Default" comment="" />
+      <created>1505220723395</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1505220723395</updated>
+      <workItem from="1505220724918" duration="133000" />
+      <workItem from="1505220937811" duration="2545000" />
+      <workItem from="1505225942521" duration="112000" />
+      <workItem from="1505586719416" duration="546000" />
+      <workItem from="1506003576785" duration="219000" />
+      <workItem from="1506004215264" duration="4000" />
+      <workItem from="1506004235459" duration="4000" />
+      <workItem from="1506004273665" duration="12065000" />
+      <workItem from="1506440871481" duration="4463000" />
+      <workItem from="1506503713348" duration="6000" />
+      <workItem from="1506504168816" duration="344000" />
+      <workItem from="1506506172238" duration="223000" />
+      <workItem from="1506506815066" duration="412000" />
+      <workItem from="1506507249526" duration="76000" />
+      <workItem from="1506509798387" duration="71000" />
+      <workItem from="1506518969154" duration="2245000" />
+      <workItem from="1506524355013" duration="2984000" />
+      <workItem from="1506527382050" duration="162000" />
+      <workItem from="1506571120810" duration="151000" />
+      <workItem from="1506607605583" duration="1939000" />
+      <workItem from="1506610700869" duration="1213000" />
+      <workItem from="1506612197166" duration="598000" />
+      <workItem from="1506612860482" duration="396000" />
+      <workItem from="1506872041255" duration="33000" />
+      <workItem from="1506872206851" duration="36000" />
+      <workItem from="1506872261142" duration="17000" />
+      <workItem from="1507798314841" duration="21319000" />
+      <workItem from="1507826391915" duration="3508000" />
+      <workItem from="1507883567619" duration="8374000" />
+      <workItem from="1507892119741" duration="112000" />
+      <workItem from="1507995327004" duration="4507000" />
+      <workItem from="1507999901972" duration="1336000" />
+      <workItem from="1508005242908" duration="1289000" />
+      <workItem from="1508338207242" duration="12987000" />
+      <workItem from="1510064733225" duration="393000" />
+      <workItem from="1510152422888" duration="8971000" />
+      <workItem from="1510242854040" duration="7252000" />
+      <workItem from="1510260176403" duration="86000" />
+      <workItem from="1510299922386" duration="2860000" />
+      <workItem from="1510304561878" duration="535000" />
+      <workItem from="1510307251413" duration="419000" />
+      <workItem from="1510491091595" duration="3434000" />
+      <workItem from="1510507269119" duration="60000" />
+      <workItem from="1510519747349" duration="4382000" />
+      <workItem from="1510524187517" duration="7985000" />
+      <workItem from="1510532480705" duration="102000" />
+      <workItem from="1510750428318" duration="6979000" />
+      <workItem from="1510757531713" duration="3914000" />
+      <workItem from="1510893722027" duration="12016000" />
+      <workItem from="1510907532727" duration="1359000" />
+      <workItem from="1510909132863" duration="4555000" />
+      <workItem from="1510914005183" duration="406000" />
+      <workItem from="1511107025550" duration="5186000" />
+      <workItem from="1511112568119" duration="560000" />
+      <workItem from="1511197249714" duration="343000" />
+      <workItem from="1511197655133" duration="4290000" />
+      <workItem from="1511203334239" duration="2146000" />
+      <workItem from="1511287282274" duration="4238000" />
+      <workItem from="1511368848926" duration="616000" />
+      <workItem from="1511371289941" duration="2301000" />
+      <workItem from="1511379571277" duration="6157000" />
+      <workItem from="1511533794770" duration="779000" />
+      <workItem from="1511538659783" duration="1735000" />
+      <workItem from="1511541974175" duration="1740000" />
+      <workItem from="1511598002415" duration="682000" />
+      <workItem from="1511598783979" duration="403000" />
+      <workItem from="1511617198445" duration="75000" />
+      <workItem from="1511617575666" duration="262000" />
+      <workItem from="1511621730831" duration="192000" />
+      <workItem from="1511622279955" duration="141000" />
+      <workItem from="1511622917953" duration="484000" />
+      <workItem from="1511704580221" duration="369000" />
+      <workItem from="1511705651453" duration="143000" />
+      <workItem from="1511706164974" duration="221000" />
+      <workItem from="1511707584164" duration="799000" />
+      <workItem from="1511717668652" duration="56000" />
+      <workItem from="1512116777621" duration="1653000" />
+      <workItem from="1512492204425" duration="129000" />
+      <workItem from="1512492970302" duration="185000" />
+      <workItem from="1512493314079" duration="58000" />
+      <workItem from="1512493464572" duration="26000" />
+      <workItem from="1513167896443" duration="9483000" />
+      <workItem from="1513866625291" duration="9722000" />
+      <workItem from="1514312234735" duration="2128000" />
+      <workItem from="1514644953953" duration="3246000" />
+      <workItem from="1514648228652" duration="172000" />
+      <workItem from="1514885389767" duration="23915000" />
+      <workItem from="1514996168942" duration="8400000" />
+      <workItem from="1515327486891" duration="3067000" />
+      <workItem from="1515427123518" duration="4461000" />
+      <workItem from="1515483727168" duration="8707000" />
+      <workItem from="1515506465925" duration="81000" />
+      <workItem from="1515683394179" duration="6000" />
+      <workItem from="1515683663826" duration="244000" />
+      <workItem from="1515687751122" duration="118000" />
+      <workItem from="1515771904027" duration="6795000" />
+      <workItem from="1515838532611" duration="258000" />
+      <workItem from="1516028537774" duration="3637000" />
+      <workItem from="1516034846389" duration="1747000" />
+      <workItem from="1516094728398" duration="6861000" />
+      <workItem from="1516195661532" duration="18894000" />
+      <workItem from="1516214836384" duration="1176000" />
+      <workItem from="1516223120876" duration="192000" />
+      <workItem from="1516223853253" duration="1136000" />
+      <workItem from="1516225350319" duration="37000" />
+      <workItem from="1516462064370" duration="1193000" />
+      <workItem from="1516463986751" duration="56000" />
+      <workItem from="1516464427453" duration="3598000" />
+      <workItem from="1516658092748" duration="392000" />
+      <workItem from="1516722370026" duration="2000" />
+      <workItem from="1516725185323" duration="3000" />
+      <workItem from="1516804415675" duration="7546000" />
+      <workItem from="1516828029762" duration="9595000" />
+      <workItem from="1516838056680" duration="433000" />
+      <workItem from="1516894110371" duration="607000" />
+      <workItem from="1516949378975" duration="3848000" />
+      <workItem from="1516953408117" duration="215000" />
+      <workItem from="1517114578146" duration="240000" />
+      <workItem from="1517149753473" duration="127000" />
+      <workItem from="1517229684807" duration="778000" />
+      <workItem from="1517233942211" duration="13074000" />
+      <workItem from="1517250366027" duration="3339000" />
+      <workItem from="1517259634142" duration="4141000" />
+      <workItem from="1517264101924" duration="799000" />
+      <workItem from="1517402066160" duration="15453000" />
+      <workItem from="1517419835931" duration="4011000" />
+      <workItem from="1517428692024" duration="200000" />
+      <workItem from="1517486091786" duration="5505000" />
+      <workItem from="1517518849585" duration="3727000" />
+      <workItem from="1517553795000" duration="4253000" />
+      <workItem from="1517564967470" duration="1516000" />
+      <workItem from="1517657228413" duration="7249000" />
+      <workItem from="1517755757369" duration="4172000" />
+      <workItem from="1517859510172" duration="7945000" />
+      <workItem from="1517868563149" duration="2939000" />
+      <workItem from="1517903611196" duration="390000" />
+      <workItem from="1517904045135" duration="194000" />
+      <workItem from="1517991516742" duration="9490000" />
+      <workItem from="1518009643489" duration="12844000" />
+      <workItem from="1518040804126" duration="705000" />
+      <workItem from="1518158691010" duration="8261000" />
+      <workItem from="1518350614133" duration="6549000" />
+      <workItem from="1518361657830" duration="3276000" />
+      <workItem from="1518379515167" duration="2345000" />
+      <workItem from="1518503245483" duration="206000" />
+      <workItem from="1518607468068" duration="4628000" />
+      <workItem from="1518612493667" duration="140000" />
+      <workItem from="1518613392590" duration="18000" />
+      <workItem from="1518718105564" duration="900000" />
+      <workItem from="1518726797062" duration="8778000" />
+      <workItem from="1518737083770" duration="563000" />
+      <workItem from="1518875512906" duration="2141000" />
+      <workItem from="1518884227713" duration="4659000" />
+      <workItem from="1518890386266" duration="2511000" />
+      <workItem from="1518894001275" duration="72000" />
+      <workItem from="1519222871845" duration="567000" />
+      <workItem from="1519223622409" duration="479000" />
+      <workItem from="1519224247204" duration="746000" />
+      <workItem from="1519226358168" duration="1572000" />
+      <workItem from="1519316496938" duration="9000" />
+      <workItem from="1519749591223" duration="2000" />
+      <workItem from="1520084191689" duration="8736000" />
+      <workItem from="1521039362506" duration="11912000" />
+      <workItem from="1521087185759" duration="1152000" />
+      <workItem from="1521122251746" duration="811000" />
+      <workItem from="1521795427901" duration="1663000" />
+      <workItem from="1521798335962" duration="1901000" />
+      <workItem from="1523085386362" duration="812000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TimeTrackingManager">
+    <option name="totallyTimeSpent" value="506577000" />
+  </component>
+  <component name="TodoView">
+    <todo-panel id="selected-file">
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+    <todo-panel id="all">
+      <are-packages-shown value="true" />
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-8" y="-8" width="1382" height="754" extended-state="6" />
+    <editor active="true" />
+    <layout>
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.14641288" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32972136" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4024768" sideWeight="0.50732064" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.329429" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.24963397" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4133127" sideWeight="0.49267936" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.32972136" sideWeight="0.49707174" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="processedProjectFiles" value="true" />
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/changePassword.php</url>
+          <line>20</line>
+          <option name="timeStamp" value="110" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/index.php</url>
+          <line>79</line>
+          <option name="timeStamp" value="428" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/ajax.php</url>
+          <line>177</line>
+          <option name="timeStamp" value="468" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/functions.php</url>
+          <line>55</line>
+          <option name="timeStamp" value="478" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/updateProductForm.php</url>
+          <line>91</line>
+          <option name="timeStamp" value="479" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/reports.php</url>
+          <line>788</line>
+          <option name="timeStamp" value="521" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/reports.php</url>
+          <line>578</line>
+          <option name="timeStamp" value="560" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/reports.php</url>
+          <line>545</line>
+          <option name="timeStamp" value="582" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/fileExport.php</url>
+          <line>110</line>
+          <option name="timeStamp" value="584" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/showOrder.php</url>
+          <line>106</line>
+          <option name="timeStamp" value="632" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/ordersAdmin.php</url>
+          <line>87</line>
+          <option name="timeStamp" value="651" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/reports.php</url>
+          <line>992</line>
+          <option name="timeStamp" value="672" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/reports.php</url>
+          <line>524</line>
+          <option name="timeStamp" value="673" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/vatDiscounts.php</url>
+          <line>20</line>
+          <option name="timeStamp" value="682" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/ajax.php</url>
+          <line>19</line>
+          <option name="timeStamp" value="688" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="php">
+          <url>file://$PROJECT_DIR$/main.php</url>
+          <line>24</line>
+          <option name="timeStamp" value="692" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/dateSelector.js</url>
+          <option name="timeStamp" value="383" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/fash4u.js</url>
+          <line>459</line>
+          <option name="timeStamp" value="473" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/fash4u.js</url>
+          <line>7</line>
+          <option name="timeStamp" value="660" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/fash4u.js</url>
+          <line>230</line>
+          <option name="timeStamp" value="690" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/fash4u.js</url>
+          <line>57</line>
+          <option name="timeStamp" value="691" />
+        </line-breakpoint>
+      </breakpoints>
+      <option name="time" value="693" />
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="JavascriptDebugType">
+        <watch expression="amountField_updateAmount" language="JavaScript" />
+        <watch expression="size_updateAmount" language="JavaScript" />
+        <watch expression="color_updateAmount" language="JavaScript" />
+      </configuration>
+      <configuration name="PhpWebAppRunConfigurationType">
+        <watch expression="$unitInStockNew" language="PHP" />
+        <watch expression="$_SESSION['unit_in_stock_array'][$key]" language="PHP" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/../fashion4u/index.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="51">
+          <caret line="230" column="8" lean-forward="false" selection-start-line="230" selection-start-column="8" selection-end-line="230" selection-end-column="8" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/updateAmount.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2024">
+          <caret line="91" column="87" lean-forward="false" selection-start-line="91" selection-start-column="87" selection-end-line="91" selection-end-column="87" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/CartViewController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="321">
+          <caret line="19" column="28" lean-forward="true" selection-start-line="19" selection-start-column="28" selection-end-line="19" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/FileClass.php" />
+    <entry file="file://$PROJECT_DIR$/DB/Entities/CartEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="69">
+          <caret line="15" column="15" lean-forward="true" selection-start-line="15" selection-start-column="15" selection-end-line="15" selection-end-column="15" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/parsecsv.lib.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="5474">
+          <caret line="238" column="16" lean-forward="false" selection-start-line="238" selection-start-column="12" selection-end-line="238" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/CartController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Models/CartModel.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="184">
+          <caret line="8" column="2" lean-forward="true" selection-start-line="8" selection-start-column="2" selection-end-line="8" selection-end-column="2" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/ColorEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="529">
+          <caret line="23" column="9" lean-forward="false" selection-start-line="16" selection-start-column="8" selection-end-line="23" selection-end-column="9" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/fileExport.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2599">
+          <caret line="113" column="0" lean-forward="false" selection-start-line="113" selection-start-column="0" selection-end-line="113" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../../phpMyAdmin/lint.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="276">
+          <caret line="12" column="0" lean-forward="false" selection-start-line="12" selection-start-column="0" selection-end-line="12" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../../phpMyAdmin/import.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="253">
+          <caret line="11" column="0" lean-forward="false" selection-start-line="11" selection-start-column="0" selection-end-line="11" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../../phpMyAdmin/export.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="253">
+          <caret line="11" column="0" lean-forward="false" selection-start-line="11" selection-start-column="0" selection-end-line="11" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/OrderController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="176">
+          <caret line="31" column="0" lean-forward="false" selection-start-line="31" selection-start-column="0" selection-end-line="31" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/OrderEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="161">
+          <caret line="136" column="17" lean-forward="false" selection-start-line="136" selection-start-column="17" selection-end-line="136" selection-end-column="17" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Models/OrderModel.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="483">
+          <caret line="21" column="128" lean-forward="false" selection-start-line="21" selection-start-column="128" selection-end-line="21" selection-end-column="128" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/orders.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1334">
+          <caret line="66" column="148" lean-forward="false" selection-start-line="66" selection-start-column="148" selection-end-line="66" selection-end-column="148" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/CustomerEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-559">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/CustomerController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="391">
+          <caret line="40" column="28" lean-forward="false" selection-start-line="40" selection-start-column="28" selection-end-line="40" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/css/shop.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-27">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/css/style.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="6141">
+          <caret line="267" column="8" lean-forward="false" selection-start-line="267" selection-start-column="8" selection-end-line="267" selection-end-column="8" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Models/ProductModel.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1311">
+          <caret line="64" column="12" lean-forward="false" selection-start-line="64" selection-start-column="12" selection-end-line="64" selection-end-column="12" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/placeOrder.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="92">
+          <caret line="70" column="45" lean-forward="false" selection-start-line="70" selection-start-column="45" selection-end-line="70" selection-end-column="45" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/SizeEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-831">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/CategoryEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-207">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Models/CategoryModel.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="207">
+          <caret line="28" column="9" lean-forward="true" selection-start-line="26" selection-start-column="8" selection-end-line="28" selection-end-column="9" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/DiscountsEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="276">
+          <caret line="12" column="34" lean-forward="true" selection-start-line="12" selection-start-column="34" selection-end-line="12" selection-end-column="34" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/VatEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../../phpMyAdmin/sql.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="221">
+          <caret line="13" column="0" lean-forward="false" selection-start-line="13" selection-start-column="0" selection-end-line="13" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/showOrder.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2162">
+          <caret line="96" column="102" lean-forward="false" selection-start-line="96" selection-start-column="99" selection-end-line="96" selection-end-column="102" />
+          <folding>
+            <marker date="1520087379944" expanded="true" signature="428:473" ph="SELECT * FRO... products" />
+            <marker date="1520087379944" expanded="true" signature="1164:1444" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="1191:1444" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="1295:1444" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="1306:1432" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="1316:1420" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="2369:2472" ph="..." />
+            <marker date="1520087379944" expanded="true" signature="2369:2519" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/addProduct.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/addProductForm.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-966">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Entities/ProductEntity.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="46">
+          <caret line="11" column="15" lean-forward="false" selection-start-line="11" selection-start-column="15" selection-end-line="11" selection-end-column="25" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/updateProductForm.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#70#100#0#PHP" expanded="false" />
+            <element signature="e#283#306#0#PHP" expanded="false" />
+            <element signature="e#491#521#0#PHP" expanded="false" />
+            <element signature="e#2868#2899#0#PHP" expanded="false" />
+            <element signature="e#3274#3294#0#PHP" expanded="false" />
+            <marker date="1517489805858" expanded="true" signature="3044:3089" ph="SELECT * FRO... products" />
+            <marker date="1517489805858" expanded="true" signature="4337:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4369:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4409:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4582:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4628:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4682:5458" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="4733:5047" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="5099:5426" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="5512:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="5564:5702" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="5979:6223" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="6579:6983" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="6632:6952" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7037:7300" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7089:7269" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7353:7405" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7353:7593" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7405:7458" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7405:7563" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="7671:7723" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="8222:8274" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="8488:8540" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="8757:9040" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="8809:8988" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="9355:9719" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="9406:9688" ph="..." />
+            <marker date="1517489805858" expanded="true" signature="10246:10371" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/js/main/jquery-1.11.1.min.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="117">
+          <caret line="1" column="27232" lean-forward="false" selection-start-line="1" selection-start-column="27232" selection-end-line="1" selection-end-column="27232" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Models/MiscModel.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="851">
+          <caret line="37" column="103" lean-forward="true" selection-start-line="37" selection-start-column="44" selection-end-line="37" selection-end-column="103" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/functions.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1334">
+          <caret line="130" column="82" lean-forward="false" selection-start-line="130" selection-start-column="82" selection-end-line="130" selection-end-column="82" />
+          <folding>
+            <element signature="n#GroupOptions#0;n#!!top" expanded="false" />
+            <element signature="n#CategoryOptions#0;n#!!top" expanded="false" />
+            <element signature="n#ColorOptions#0;n#!!top" expanded="false" />
+            <element signature="n#GroupOptionsUpdate#0;n#!!top" expanded="false" />
+            <element signature="n#CategoryOptionsUpdate#0;n#!!top" expanded="false" />
+            <element signature="n#ColorOptionsUpdate#0;n#!!top" expanded="false" />
+            <element signature="n#GetCategoryIndex#0;n#!!top" expanded="false" />
+            <element signature="n#ChangeAmountsAfterUpdateProduct#0;n#!!top" expanded="false" />
+            <element signature="e#6387#6435#0#PHP" expanded="false" />
+            <element signature="e#6922#6991#0#PHP" expanded="false" />
+            <element signature="e#7228#7305#0#PHP" expanded="false" />
+            <element signature="e#8087#8128#0#PHP" expanded="false" />
+            <element signature="n#ChangeAttributeToIndex#0;n#!!top" expanded="false" />
+            <element signature="n#ExplodeUnitInStockString#0;n#!!top" expanded="false" />
+            <element signature="n#ImplodeUnitInStockString#0;n#!!top" expanded="false" />
+            <element signature="e#11425#11471#0#PHP" expanded="false" />
+            <element signature="e#12010#12051#0#PHP" expanded="false" />
+            <element signature="e#12520#12563#0#PHP" expanded="false" />
+            <element signature="n#ContactMailToAdmin#0;n#!!top" expanded="false" />
+            <element signature="n#AddGoBackButton#0;n#!!top" expanded="false" />
+            <element signature="n#CustomerNamesOptions#0;n#!!top" expanded="false" />
+            <element signature="n#CreateGroupsNamesString#0;n#!!top" expanded="false" />
+            <element signature="n#CountCombinationsOfProduct#0;n#!!top" expanded="false" />
+            <element signature="n#CreateMostSoldProductSellsArray#0;n#!!top" expanded="false" />
+            <element signature="n#UpdateProductSellsCounter#0;n#!!top" expanded="false" />
+            <element signature="n#CreateArrayByStatus#0;n#!!top" expanded="false" />
+            <element signature="n#CreateArrayByCustomerID#0;n#!!top" expanded="false" />
+            <element signature="n#UpdateArraysForUnitInStock#0;n#!!top" expanded="false" />
+            <element signature="n#CreateKeysAssociativeArray#0;n#!!top" expanded="false" />
+            <element signature="n#AddKeyToArray#0;n#!!top" expanded="false" />
+            <element signature="n#ConvertKeysAssociativeArrayToString#0;n#!!top" expanded="false" />
+            <element signature="n#CreateUnitInStockArrayForCancelledOrders#0;n#!!top" expanded="false" />
+            <element signature="n#UpdateStockAfterCancellingOrder#0;n#!!top" expanded="false" />
+            <element signature="n#ChangeUnitInStockAmountsAfterCancel#0;n#!!top" expanded="false" />
+            <element signature="n#BuildSqlAfterCancellingOrders#0;n#!!top" expanded="false" />
+            <marker date="1518877547595" expanded="true" signature="444:565" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="1357:1486" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="1876:2047" ph="..." />
+            <marker date="1518877547595" expanded="false" signature="1987:2013" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="2518:2647" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="2765:2886" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="3590:3727" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="3861:3990" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="4383:4562" ph="..." />
+            <marker date="1518877547595" expanded="false" signature="4502:4528" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="4671:4842" ph="..." />
+            <marker date="1518877547595" expanded="false" signature="4782:4808" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="12865:12885" ph="SELECT * FRO... orders" />
+            <marker date="1518877547595" expanded="true" signature="13604:13649" ph="SELECT * FRO... products" />
+            <marker date="1518877547595" expanded="true" signature="15247:15497" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="15669:15882" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="16581:16613" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="18456:18488" ph="..." />
+            <marker date="1518877547595" expanded="true" signature="25024:25064" ph="UPDATE produ... " />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/MiscController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="437">
+          <caret line="19" column="8" lean-forward="false" selection-start-line="19" selection-start-column="8" selection-end-line="19" selection-end-column="8" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/vatDiscounts.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="805">
+          <caret line="35" column="39" lean-forward="false" selection-start-line="35" selection-start-column="39" selection-end-line="35" selection-end-column="39" />
+          <folding>
+            <element signature="e#1731#1757#0#PHP" expanded="false" />
+            <marker date="1521051622537" expanded="true" signature="182:205" ph="UPDATE misc " />
+            <marker date="1521051622537" expanded="true" signature="550:703" ph="UPDATE misc " />
+            <marker date="1521051622537" expanded="true" signature="563:686" ph="UPDATE misc " />
+            <marker date="1521051622537" expanded="true" signature="563:703" ph="UPDATE misc " />
+            <marker date="1521051622537" expanded="true" signature="1916:2135" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="1916:4895" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="1947:2135" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2125:2135" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2193:2662" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2325:2448" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2325:2452" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2325:2505" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2728:4884" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2907:4869" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2955:4143" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="2955:4168" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3032:4087" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3032:4118" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3128:3408" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3524:4087" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3732:4019" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="3733:4014" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="4236:4704" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="4283:4657" ph="..." />
+            <marker date="1521051622537" expanded="true" signature="4376:4626" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/header.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/index.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="98">
+          <caret line="215" column="0" lean-forward="false" selection-start-line="215" selection-start-column="0" selection-end-line="215" selection-end-column="0" />
+          <folding>
+            <element signature="e#2494#2526#0#PHP" expanded="false" />
+            <element signature="e#4226#4258#0#PHP" expanded="false" />
+            <element signature="e#4586#4623#0#PHP" expanded="false" />
+            <element signature="e#4812#4849#0#PHP" expanded="false" />
+            <element signature="e#5003#5057#0#PHP" expanded="false" />
+            <element signature="e#5221#5284#0#PHP" expanded="false" />
+            <element signature="e#5443#5479#0#PHP" expanded="false" />
+            <element signature="e#5806#5860#0#PHP" expanded="false" />
+            <element signature="e#6028#6074#0#PHP" expanded="false" />
+            <element signature="e#6279#6350#0#PHP" expanded="false" />
+            <element signature="e#6719#6762#0#PHP" expanded="false" />
+            <element signature="e#6910#6964#0#PHP" expanded="false" />
+            <element signature="e#7646#7756#0#PHP" expanded="false" />
+            <marker date="1521087682369" expanded="true" signature="1455:1478" ph="SELECT email... customers" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ajax.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding>
+            <element signature="e#50#80#0#PHP" expanded="false" />
+            <element signature="e#4287#4322#0#PHP" expanded="false" />
+            <element signature="e#5222#5259#0#PHP" expanded="false" />
+            <element signature="e#6442#6485#0#PHP" expanded="false" />
+            <marker date="1518363783845" expanded="true" signature="2994:3039" ph="SELECT * FRO... products" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/showProduct.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1909">
+          <caret line="85" column="0" lean-forward="false" selection-start-line="85" selection-start-column="0" selection-end-line="85" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/js/fash4u.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1863">
+          <caret line="513" column="36" lean-forward="false" selection-start-line="513" selection-start-column="36" selection-end-line="513" selection-end-column="36" />
+          <folding>
+            <element signature="e#14#100#0" expanded="false" />
+            <element signature="e#155#171#0" expanded="false" />
+            <element signature="e#208#2297#0" expanded="false" />
+            <element signature="e#2319#2337#0" expanded="false" />
+            <element signature="e#3337#3440#0" expanded="false" />
+            <element signature="e#5860#6051#0" expanded="false" />
+            <element signature="e#6092#6283#0" expanded="false" />
+            <element signature="e#6326#6549#0" expanded="false" />
+            <element signature="e#7710#7731#0" expanded="false" />
+            <element signature="e#8111#8164#0" expanded="false" />
+            <element signature="e#10953#10983#0" expanded="false" />
+            <element signature="e#11404#11425#0" expanded="false" />
+            <element signature="e#12074#13096#0" expanded="false" />
+            <element signature="e#13581#13602#0" expanded="false" />
+            <element signature="e#14435#14453#0" expanded="false" />
+            <element signature="e#15694#15721#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/showCart.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1127">
+          <caret line="51" column="54" lean-forward="false" selection-start-line="51" selection-start-column="54" selection-end-line="51" selection-end-column="54" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/main.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1748">
+          <caret line="76" column="33" lean-forward="false" selection-start-line="76" selection-start-column="33" selection-end-line="76" selection-end-column="33" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/OptionsController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="759">
+          <caret line="39" column="11" lean-forward="false" selection-start-line="39" selection-start-column="11" selection-end-line="39" selection-end-column="11" />
+          <folding>
+            <marker date="1521087444883" expanded="true" signature="1149:1169" ph="SELECT vat F... misc" />
+            <marker date="1521087444883" expanded="true" signature="1522:1627" ph="SELECT endOf... misc" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/shop.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3358">
+          <caret line="148" column="49" lean-forward="false" selection-start-line="148" selection-start-column="49" selection-end-line="148" selection-end-column="49" />
+          <folding>
+            <marker date="1520090377199" expanded="true" signature="6301:6630" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="6396:6630" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="6429:6630" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="6534:6630" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="6843:6931" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="7164:7254" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="7439:8124" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="8313:8395" ph="..." />
+            <marker date="1520090377199" expanded="false" signature="8357:8372" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="8373:8395" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9139:9276" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9166:9276" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9191:9276" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9470:9726" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9494:9726" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9530:9643" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="9690:9713" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10005:10570" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10092:10555" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10192:10247" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10346:10401" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10486:10540" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10793:11074" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10880:11059" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="10990:11044" ph="..." />
+            <marker date="1520090377199" expanded="true" signature="11146:11160" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/reports.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="690">
+          <caret line="178" column="40" lean-forward="false" selection-start-line="178" selection-start-column="40" selection-end-line="178" selection-end-column="40" />
+          <folding>
+            <element signature="e#6#36#0#PHP" expanded="false" />
+            <element signature="e#264#288#0#PHP" expanded="false" />
+            <element signature="e#437#470#0#PHP" expanded="false" />
+            <element signature="e#604#624#0#PHP" expanded="false" />
+            <element signature="e#834#881#0#PHP" expanded="false" />
+            <element signature="e#1228#1247#0#PHP" expanded="false" />
+            <element signature="e#1439#4133#0#PHP" expanded="false" />
+            <element signature="e#1482#2532#0#PHP" expanded="false" />
+            <element signature="e#2542#2912#0#PHP" expanded="false" />
+            <element signature="e#2922#4091#0#PHP" expanded="false" />
+            <element signature="e#4552#4585#0#PHP" expanded="false" />
+            <element signature="e#6507#6524#0#PHP" expanded="false" />
+            <element signature="e#6604#6630#0#PHP" expanded="false" />
+            <element signature="e#7515#7540#0#PHP" expanded="false" />
+            <element signature="e#8727#8754#0#PHP" expanded="false" />
+            <element signature="e#9723#9746#0#PHP" expanded="false" />
+            <element signature="e#13414#13433#0#PHP" expanded="false" />
+            <element signature="e#13808#16507#0#PHP" expanded="false" />
+            <element signature="e#14396#16507#0#PHP" expanded="false" />
+            <element signature="e#16662#16695#0#PHP" expanded="false" />
+            <element signature="e#16712#22047#0#PHP" expanded="false" />
+            <element signature="e#21034#21069#0#PHP" expanded="false" />
+            <element signature="e#22186#22219#0#PHP" expanded="false" />
+            <element signature="e#24482#24506#0#PHP" expanded="false" />
+            <element signature="e#31382#31412#0#PHP" expanded="false" />
+            <element signature="n#PrintMostSoldProductInfo#0;n#!!top" expanded="false" />
+            <element signature="e#33497#33530#0#PHP" expanded="false" />
+            <element signature="n#PrintOutOfStockProductsInfo#0;n#!!top" expanded="false" />
+            <element signature="e#35057#35076#0#PHP" expanded="false" />
+            <element signature="n#PrintProductInfo#0;n#!!top" expanded="false" />
+            <element signature="e#36149#36180#0#PHP" expanded="false" />
+            <element signature="n#PrintProductCombinationsTable#0;n#!!top" expanded="false" />
+            <element signature="e#37410#37460#0#PHP" expanded="false" />
+            <element signature="n#PrintCustomerInformation_OrdersByCustomer#0;n#!!top" expanded="false" />
+            <element signature="e#38955#38990#0#PHP" expanded="false" />
+            <element signature="n#PrintShortOrdersTable#0;n#!!top" expanded="false" />
+            <element signature="e#40506#40557#0#PHP" expanded="false" />
+            <element signature="n#PrintCustomerInformation_OrdersByStatus#0;n#!!top" expanded="false" />
+            <element signature="e#43637#43676#0#PHP" expanded="false" />
+            <element signature="n#PrintOrderIntroduction_OrdersByCustomer#0;n#!!top" expanded="false" />
+            <element signature="e#45682#45730#0#PHP" expanded="false" />
+            <element signature="n#PrintTopFormInReport#0;n#!!top" expanded="false" />
+            <marker date="1521047119300" expanded="true" signature="505:528" ph="SELECT * FRO... customers" />
+            <marker date="1521047119300" expanded="true" signature="890:959" ph="SELECT CONCA... customers" />
+            <marker date="1521047119300" expanded="true" signature="4970:5065" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="5866:5888" ph="SELECT * FRO... products" />
+            <marker date="1521047119300" expanded="true" signature="6188:6409" ph="SELECT order... orders" />
+            <marker date="1521047119300" expanded="true" signature="7060:7100" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="14160:14212" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="14530:14578" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="24697:25324" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="24724:25324" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="24889:25324" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="24943:25324" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="24982:25305" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="25077:25282" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="25379:26663" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="25418:26062" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="25485:26039" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="26101:26627" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="26180:26558" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="26717:27563" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="26757:27544" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="26834:27521" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="27622:28578" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="27661:28072" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="27735:28049" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28111:28559" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28189:28536" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28632:30011" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28675:29313" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28741:29285" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28879:29254" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="28943:29086" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29006:29047" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29356:29988" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29420:29960" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29558:29929" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29622:29765" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="29685:29726" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30065:30263" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30104:30263" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30179:30263" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30465:31009" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30504:30990" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30577:30967" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="30662:30940" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="31078:31309" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="31137:31290" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="32373:32705" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="32415:32705" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="32447:32668" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="32478:32635" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="33912:34286" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="33958:34286" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="33994:34245" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="34029:34208" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="36480:36733" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="36508:36705" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="36535:36676" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="39128:39489" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="39170:39489" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="39198:39460" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="39225:39431" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="42320:42854" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="42440:42854" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="42476:42817" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="42511:42780" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="45786:45799" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="45800:46195" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="45879:45908" ph="..." />
+            <marker date="1521047119300" expanded="true" signature="45909:46189" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ordersAdmin.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="506">
+          <caret line="44" column="61" lean-forward="false" selection-start-line="44" selection-start-column="57" selection-end-line="44" selection-end-column="61" />
+          <folding>
+            <element signature="e#98#128#0#PHP" expanded="false" />
+            <element signature="e#452#476#0#PHP" expanded="false" />
+            <element signature="e#2495#2523#0#PHP" expanded="false" />
+            <element signature="e#2884#4336#0#PHP" expanded="false" />
+            <element signature="e#3250#4336#0#PHP" expanded="false" />
+            <marker date="1518892418216" expanded="true" signature="868:965" ph="SELECT * FRO... orders" />
+            <marker date="1518892418216" expanded="true" signature="1230:1295" ph="SELECT * FRO... products" />
+            <marker date="1518892418216" expanded="true" signature="2130:2265" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="2290:2399" ph="UPDATE order... " />
+            <marker date="1518892418216" expanded="true" signature="2727:2866" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="2935:3155" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="2935:3164" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="2935:3239" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="2935:3240" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="2935:3241" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="3350:3625" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="3660:3948" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="4057:4332" ph="SELECT order... orders" />
+            <marker date="1518892418216" expanded="true" signature="4654:4723" ph="SELECT CONCA... customers" />
+            <marker date="1518892418216" expanded="true" signature="5089:6742" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5126:6731" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5161:5851" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5266:5832" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5411:5596" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5639:5808" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5886:6716" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="5991:6697" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6136:6461" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6249:6434" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6504:6673" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6784:6785" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6784:7192" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6821:7192" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6913:7192" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6925:7179" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="6936:7166" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="7192:7231" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="7721:7895" ph="..." />
+            <marker date="1518892418216" expanded="true" signature="7721:7996" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DB/Controllers/ProductController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="23">
+          <caret line="88" column="42" lean-forward="false" selection-start-line="88" selection-start-column="42" selection-end-line="88" selection-end-column="42" />
+          <folding>
+            <marker date="1518610898366" expanded="true" signature="3275:3315" ph="SELECT COUNT... products" />
+            <marker date="1518610898366" expanded="true" signature="5628:5673" ph="SELECT * FRO... products" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>
