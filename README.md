@@ -1,96 +1,39 @@
-# Fashion4U 👗
+# Fashion4U
 
-**Fashion4U** is a full e-commerce web application for a clothing store, built with PHP and MySQL.
-It was my final project for an Associate Engineer's degree in Software (Technion), completed in April 2018.
+I built Fashion4U in 2018 as my final project in the Software Associate Engineering program at the National School for Practical Engineers, on the Technion campus in Haifa, Israel.
 
-The storefront is in Hebrew with a right-to-left (RTL) layout.
+Fashion4U is a fictional online clothing store. What excited me most about building it was seeing the same shop from two sides. As a customer, I could choose a tracksuit, pick my size and color, and place an order. Then I could sign in as the store manager, find that same order, and start preparing it. That link between the storefront and the work behind it was my favorite part of the project.
 
----
+## Three kinds of users
 
-## Features
+- **Guests** can browse the men's, women's, and children's collections and filter them by category.
+- **Registered customers** can fill a shopping cart, place orders, and follow the status of their orders.
+- **The store manager** handles orders, products, stock, prices, and reports behind the scenes.
 
-### Customers
-- **Sign up and log in**, update personal details, change password
-- **Browse the store** by group (men, women, kids) and category (shirts, shorts, swimsuits)
-- **Filter products** by category, size, color and price range (price-range slider)
-- **Search products** by name
-- **Product page** with size and color selection and live stock checks (AJAX)
-- **Shopping cart**: add, update quantities, remove items
-- **Place orders** and view order history and order details
-- **Contact / about** page
+## A shopping trip through Fashion4U
 
-### Store owner (admin)
-- **Product management**: add, update and delete products, update stock per size and color
-- **Order management**: view new and in-progress orders and update their status
-  (New → In progress → Shipped / Cancelled)
-- **Pricing settings**: set the VAT rate and an end-of-season sale discount, applied to all prices
-- **Reports**: stock, out-of-stock products, best-selling product, orders by customer and orders by status
-- **CSV export** of reports
+In my final presentation, I started as a guest browsing the collections. When I tried to add an item to my cart, the site asked me to sign in or create an account. I signed in, picked a tracksuit and a pair of pajamas, and chose a size and color for each.
 
----
+The cart shows prices before VAT and says so clearly. At checkout, I could choose store pickup, registered mail, or home delivery by courier. I chose registered mail, then reviewed the merchandise subtotal, shipping fee, VAT, and final total before placing the order. A few seconds later, the new order appeared in my order history, and a confirmation email with the same details arrived in my inbox.
 
-## Tech stack
+Then I switched to the manager's account. In my store, staff contact each customer to confirm the items and collect payment details. After that, the manager updates the order to show it is being packed. Once the order is shipped or picked up, the manager marks it as fulfilled, and it leaves the active orders list.
 
-| Layer | Technologies |
-|---|---|
-| Back end | PHP 7 (`strict_types`, PDO with prepared statements) |
+## How the manager shapes the storefront
+
+- **Stock by size and color.** A detail I especially enjoyed demonstrating was a test sweater. I created it with zero stock, so customers saw it marked *out of stock*. When I added two gray sweaters in size Medium, the label changed to *in stock*, and gray Medium became available to select. The store only offers the size and color combinations it actually has.
+- **Seasonal sales and VAT.** During the demo, I turned on a 70% end-of-season discount. Prices across the store changed, and a banner appeared on the homepage to announce the sale. I could also change the VAT rate and watch every displayed price recalculate.
+- **Product removal.** When I took the test sweater off the shelves, a customer looking for it saw a message saying it had been removed and inviting them to browse other products.
+- **Reports.** The manager can view a stock report showing what is in stock, the best-selling product, and items that have sold out and need restocking. There is also a report of all orders for a selected customer, in a detailed or summary view.
+
+## Technology stack
+
+| Part of the project | Technologies I used |
+| --- | --- |
+| Page structure and styling | HTML5, CSS, and Bootstrap |
+| Client-side interactions | JavaScript and jQuery |
+| Server-side application logic | PHP |
 | Database | MySQL |
-| Front end | HTML5, CSS3, JavaScript, jQuery, AJAX |
-| UI | Bootstrap 3 (RTL), Font Awesome, noUiSlider, Bootstrap Datetimepicker, Owl Carousel, Magnific Popup |
-| Other | parsecsv (CSV export) |
-| Dev environment | XAMPP (Apache + MySQL), PhpStorm |
-
----
-
-## Architecture
-
-The back end follows an MVC-style layered structure:
-
-```
-DB/
-├── Entities/      # Data classes (Product, Customer, Order, Cart, ...)
-├── Models/        # Database access via PDO (one model per table)
-│   └── dbClass.php    # Base class: connection settings
-└── Controllers/   # Business logic between the pages and the models
-*.php              # Pages / views (shop, cart, orders, admin pages, reports)
-ajax.php           # AJAX endpoints (stock, sizes and colors, cart updates)
-functions.php      # Shared helper functions
-js/fash4u.js       # Client-side logic
-```
-
-**Main database tables:** `products`, `categories`, `groups`, `sizes`, `colors`, `customers`, `cart`, `orders`, plus settings for the VAT rate and discounts.
-
----
-
-## Running locally
-
-1. Install [XAMPP](https://www.apachefriends.org/) (Apache + MySQL, PHP 7.x).
-2. Clone the repository into `htdocs` and check out the project branch:
-   ```bash
-   git clone https://github.com/londonav2023/fashion4u.git
-   cd fashion4u
-   git checkout prod
-   ```
-3. Create a MySQL database named `fashion4u` and import the database schema.
-   > ⚠️ The SQL schema file is not in the repository yet. It will be added soon.
-4. If your MySQL credentials differ from the XAMPP defaults (`root`, no password), update them in `DB/Models/dbClass.php`.
-5. Open `http://localhost/fashion4u/` in your browser.
-
----
-
-## Known issues
-
-This project was written in 2018 as a student project. A review in 2026 found these issues, and fixes are planned:
-
-- Some shop filters build SQL from user input without parameters (SQL injection risk).
-- Admin pages have no server-side permission checks; the admin menu is only hidden in the UI.
-- Products can be deleted with a GET request that has no authentication.
-- Passwords are hashed with MD5 instead of `password_hash()`.
-- Third-party libraries are copied into the repository instead of being loaded from a package manager or CDN.
-
----
 
 ## Author
 
-**Aviad London**, QA Engineer
-[LinkedIn](https://www.linkedin.com/in/aviad-london) · aviad.london@gmail.com
+**Aviad London** · [LinkedIn](https://www.linkedin.com/in/aviad-london) · aviad.london@gmail.com
